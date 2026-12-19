@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_1e759d30fba511f19b6352540072b1e8
+    ReservedCode1: HH51YTayvj0ZA4AYskMGmZNDjON74y6tsEwo3eoocZGEIbHMGkCrQBmu2PBkjnE/DLIohkdOQP1U58VSJPTwad0RzIitQ16FHKA8NirJy6v5q6qLiiRmiyPjalyTbsC9ULzzBcy2a75e3e8D0+0Xv+xd0AF9pYprCulKgYq+2XnEwX78s5SIlZhGP8Y=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_1e759d30fba511f19b6352540072b1e8
+    ReservedCode2: HH51YTayvj0ZA4AYskMGmZNDjON74y6tsEwo3eoocZGEIbHMGkCrQBmu2PBkjnE/DLIohkdOQP1U58VSJPTwad0RzIitQ16FHKA8NirJy6v5q6qLiiRmiyPjalyTbsC9ULzzBcy2a75e3e8D0+0Xv+xd0AF9pYprCulKgYq+2XnEwX78s5SIlZhGP8Y=
+---
+
 # 贡献指南
 
 感谢你愿意参与这个项目。本项目是长期维护的公益文档，最重要的不是速度，而是准确。
@@ -6,6 +17,7 @@
 
 1. [信息核实标准](docs/meta/信息核实标准.md) — 决定你的内容能不能被合并
 2. [隐私保护规范](docs/meta/隐私保护规范.md) — 决定你的内容会不会被要求立即删除
+3. [法律内容审核规范](docs/meta/法律内容审核规范.md) — 引用法规、判断期限与救济途径时必须遵守的规则
 
 ## 二、可以做什么
 
@@ -97,6 +109,9 @@ meta: 补充截图遮盖的具体要求
 - [ ] 无任何可识别个人信息
 - [ ] 结论强度与证据强度匹配
 - [ ] 建议具体可执行，不含空泛口号
+- [ ] 法条原文与作者解释已分列，未把解释写成法条
+- [ ] 法定／校规／建议期限已区分标注
+- [ ] 申诉、投诉、行政复议、行政诉讼未混用
 - [ ] 未出现煽动对抗、鼓励违法的表述
 
 ## 七、不接受的内容
@@ -114,3 +129,4 @@ meta: 补充截图遮盖的具体要求
 2. 假定善意。多数教师与管理者并非恶意，问题往往来自规则不清或执行偏差。
 3. 允许纠错。任何人（包括维护者）都可能出错，纠错不是丢脸。
 4. 保护求助者。不追问、不公开、不外传求助者的身份信息。
+*（内容由AI生成，仅供参考）*

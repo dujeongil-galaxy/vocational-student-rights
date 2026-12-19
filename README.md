@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_1d653521fba511f1a43d525400de82e7
+    ReservedCode1: nPfrDnD2PfYfiGn8pt/ABTwgA82QrGyZId0hU3rAIicL89hUWDfotMjwoys40bkCi8SZ+ornvbNscAM0iUDFJHReHtYChp1glX6IOjgTyXPnxAkShq1SaIYwfwXfp/Ch37Y17zWbnuiEi59Ie5Xp5puyDj9eCkQKOxfZP9zl+y6M/7jZCOOqUMdO7LI=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_1d653521fba511f1a43d525400de82e7
+    ReservedCode2: nPfrDnD2PfYfiGn8pt/ABTwgA82QrGyZId0hU3rAIicL89hUWDfotMjwoys40bkCi8SZ+ornvbNscAM0iUDFJHReHtYChp1glX6IOjgTyXPnxAkShq1SaIYwfwXfp/Ch37Y17zWbnuiEi59Ie5Xp5puyDj9eCkQKOxfZP9zl+y6M/7jZCOOqUMdO7LI=
+---
+
 # 职校生权益保护指南
 
 > 面向中国职业学校学生及家长的公益性、开源权益指南。
@@ -52,9 +63,9 @@
 | 03 | [证据保存](docs/03-证据保存/README.md) | 群通知、聊天记录、实习协议、工资流水、考勤记录的固定方法 | 框架已建，内容待补充 |
 | 04 | [投诉与申诉](docs/04-投诉与申诉/README.md) | 教育行政部门、人社部门、劳动保障监察、校内申诉、行政复议 | 框架已建，内容待补充 |
 | 05 | [共同表达诉求](docs/05-共同表达诉求/README.md) | 联名反映、推选代表、材料整理的合法路径与行为边界 | 框架已建，内容待补充 |
-| 06 | [法律依据](docs/06-法律依据/README.md) | 法规原文摘录、生效时间、官方链接 | 框架已建，逐步补充 |
+| 06 | [法律依据](docs/06-法律依据/README.md) | 法规原文摘录、生效时间、官方链接 | 法规清单与主要条文摘录已建（2026-12-19 核验），待补项见模块 README |
 | 07 | [真实案例](docs/07-真实案例/README.md) | 经核实的事件记录，区分已证实事实与未经核实信息 | 收录标准已就位，案例待补充 |
-| — | [项目规范](docs/meta/信息核实标准.md) | 信息核实标准、隐私保护规范 | 已发布 |
+| — | [项目规范](docs/meta/) | 信息核实标准、隐私保护规范、法律内容审核规范、许可证方案（待确认） | 已发布 |
 
 完整索引见 [docs/README.md](docs/README.md)。
 
@@ -110,9 +121,12 @@
 内容拟采用 **CC BY-SA 4.0**（署名—相同方式共享），代码示例拟采用 **MIT**。
 许可证文件尚未最终确定，确认后将添加 `LICENSE` 与 `LICENSE-CODE` 文件。
 
+适用范围、第三方材料版权处理方式与 `LICENSE`／`NOTICE` 的建议结构，见 [许可证方案](docs/meta/许可证方案.md)（方案稿，尚未生效）。
+
 ## 十二、维护
 
-- 当前阶段：第一阶段（README、目录结构、首篇指南）
+- 当前阶段：第二阶段完成（目录结构、首篇指南、法律依据索引与项目规范已建立；法律审校修正与法释〔2026〕3 号补充已提交，待合并上线）
 - 最近更新：2026-12-19
 
 欢迎通过 Issue 提交问题与建议，通过 Pull Request 参与内容完善。
+*（内容由AI生成，仅供参考）*
