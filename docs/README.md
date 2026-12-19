@@ -7,6 +7,7 @@ AIGC:
     ContentPropagator: 001191440300708461136T1XGW3
     PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_1f9b9fa7fba511f1b7a2525400f8a581
     ReservedCode2: AiOU/K7vWqxMhiPfoPYR+lwluUNv1fvDrg8dQt86xSFnZlH1yYrETFwVqQxWswAIeuJ/Zr1khQ0BM5UshQsysuQCHdEFoOiYY5/bUcAdMLDPeOMV5r1nLKVTEKe9SnpoR+VaP/IYZa8YzJzaU+WRlevKm6dQgg69+EWRgzhPq25Sixt9A6sfrA93Pho=
+permalink: "/index.html"
 ---
 
 # 内容索引

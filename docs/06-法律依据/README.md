@@ -7,6 +7,7 @@ AIGC:
     ContentPropagator: 001191440300708461136T1XGW3
     PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_21439319fba511f1a43d525400de82e7
     ReservedCode2: Eryy9jJHSeVcmB9iNCifF42iffHUaFFViiZtzq1UZYHV0NH3Wn+VqCe8aY1ELUPrwSMokY0rHnVix1jWG753OqhEyK4Y0NYq4/YVyC4pUaxKjSFIEU2Mv/dYlBHGy0Itt9WuIfnMmoSd35A3FMSC9+tW0hMmdLoBftrThRDxiVMlYrZrpyvlFOLCFZ0=
+permalink: "/06-法律依据/index.html"
 ---
 
 # 06 法律依据
