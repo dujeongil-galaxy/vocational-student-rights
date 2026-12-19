@@ -28,7 +28,7 @@
 
     var brand = document.createElement("a");
     brand.className = "vsr-topbar__brand";
-    brand.href = withBase("/home/");
+    brand.href = withBase("/index.html");
     var mark = document.createElement("span");
     mark.className = "vsr-topbar__mark";
     mark.textContent = "VSR";
@@ -157,11 +157,13 @@
   }
 
   function init() {
-    initTheme();
     buildTopbar();
     buildToc();
     buildBackTop();
   }
+
+  // 主题在 head 阶段立即应用，避免首屏闪白
+  initTheme();
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
