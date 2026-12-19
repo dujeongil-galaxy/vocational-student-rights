@@ -1,11 +1,20 @@
 ---
-title: "01 毕业证与学籍权益"
-description: |-
-职校生权益保护指南 · 本模块说明
-permalink: "/01-毕业证与学籍/index.html"
+layout: default
+title: 01 毕业证与学籍权益
+description: 毕业证发放、学籍处理相关的判断标准、应对步骤与法律依据。
+permalink: /01-毕业证与学籍/index.html
+has_children: true
+nav_order: 10
 ---
-
 # 01 毕业证与学籍权益
+
+<div class="module-banner mb-blue">
+  <div class="module-banner__num">01</div>
+  <div class="module-banner__text">
+    <strong>毕业证与学籍权益</strong>
+    <span>学校以不发毕业证相威胁、学籍处理的法定情形、书面依据的索取方式</span>
+  </div>
+</div>
 
 本模块处理与「能不能拿到毕业证」「学籍被怎么处理」相关的问题。
 
@@ -13,7 +22,7 @@ permalink: "/01-毕业证与学籍/index.html"
 
 | 篇目 | 内容 |
 | --- | --- |
-| [学校以不发毕业证威胁学生怎么办？](学校以不发毕业证威胁学生怎么办.md) | 三种情形区分、学校合法权限、无依据的威胁清单、五步流程、三份模板 |
+| [学校以不发毕业证威胁学生怎么办？]({{ site.baseurl }}/01-毕业证与学籍/学校以不发毕业证威胁学生怎么办.html) | 三种情形区分、学校合法权限、无依据的威胁清单、五步流程、三份模板 |
 
 ## 计划篇目
 

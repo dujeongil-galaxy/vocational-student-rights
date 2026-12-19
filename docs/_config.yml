@@ -1,20 +1,35 @@
 title: "职校生权益保护指南"
 description: >-
   面向职业学校学生的实用维权知识手册，按问题类型分模块组织，提供判断标准、处理流程与法律依据原文摘录。
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
 
-# ---- Just-the-docs defaults --------------------------------------------------
+# ---- 站点地址 ---------------------------------------------------------------
+# GitHub Pages 项目站点部署在 /vocational-student-rights 子路径下，
+# baseurl 必须与此一致，否则站内绝对链接会指向域名根目录而 404。
+url: "https://dujeongil-galaxy.github.io"
+baseurl: "/vocational-student-rights"
+
+# ---- Just-the-docs ----------------------------------------------------------
 theme: null
 remote_theme: just-the-docs/just-the-docs
 plugins: [jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
+
 color_scheme: light
 search_enabled: true
-heading_anchors: true
-aux_links: {}
+search:
+  heading_level: 2
+  previews: 3
+  preview_words_before: 5
+  preview_words_after: 10
+  tokenizer_separator: /[\s\-/]+/
+  rel_url: true
+  button: false
 
-# ---- navigation -------------------------------------------------------------
+heading_anchors: 3
+nav_sort: case_insensitive
+enable_copy_code_button: true
+
+# ---- 导航 -------------------------------------------------------------------
 nav_external_links: []
-nav_footer_content: |
-  © 2024–2026 职校生权益保护指南 contributors · CC BY-SA 4.0
-# footer content is rendered from a partial; keep it minimal here
+aux_links: {}
+footer_content: >-
+  职校生权益保护指南 · 内容采用 CC BY-SA 4.0 许可 · 本站内容仅供学习参考，不构成法律意见

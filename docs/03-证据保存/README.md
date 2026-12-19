@@ -1,11 +1,19 @@
 ---
-title: "03 证据保存"
-description: |-
-职校生权益保护指南 · 本模块说明
-permalink: "/03-证据保存/index.html"
+layout: default
+title: 03 证据保存
+description: 聊天记录、录音、书面材料等证据的固定、保存与整理方法。
+permalink: /03-证据保存/index.html
+nav_order: 30
 ---
-
 # 03 证据保存
+
+<div class="module-banner mb-orange">
+  <div class="module-banner__num">03</div>
+  <div class="module-banner__text">
+    <strong>证据保存</strong>
+    <span>群通知、聊天记录、实习协议、工资流水与考勤记录的固定方法</span>
+  </div>
+</div>
 
 维权能不能成，八成看证据。本模块讲清楚：哪些材料要留、怎么留、留在哪、留多久。
 

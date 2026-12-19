@@ -1,11 +1,19 @@
 ---
-title: "04 投诉与申诉"
-description: |-
-职校生权益保护指南 · 本模块说明
-permalink: "/04-投诉与申诉/index.html"
+layout: default
+title: 04 投诉与申诉
+description: 向学校、教育主管部门投诉与申诉的流程、材料与表达要点。
+permalink: /04-投诉与申诉/index.html
+nav_order: 40
 ---
-
 # 04 投诉与申诉
+
+<div class="module-banner mb-cyan">
+  <div class="module-banner__num">04</div>
+  <div class="module-banner__text">
+    <strong>投诉与申诉</strong>
+    <span>校内申诉、教育与人社部门、劳动保障监察、行政复议与诉讼的分层路径</span>
+  </div>
+</div>
 
 本模块解决一个问题：**有冤往哪儿说，材料怎么递，多久有回音，没回音怎么办。**
 

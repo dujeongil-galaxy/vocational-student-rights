@@ -1,0 +1,58 @@
+# 站点结构化导航定义
+# topbar: 顶部固定导航栏（站点名 + 模块快捷入口）
+# sidebar: 左侧边栏导航树（与页面 front matter 的 parent/nav_order 配合）
+
+topbar:
+  - title: "首页"
+    url: "/index.html"
+  - title: "毕业证与学籍"
+    url: "/01-毕业证与学籍/index.html"
+  - title: "实习权益"
+    url: "/02-实习权益/index.html"
+  - title: "证据保存"
+    url: "/03-证据保存/index.html"
+  - title: "投诉与申诉"
+    url: "/04-投诉与申诉/index.html"
+  - title: "共同表达诉求"
+    url: "/05-共同表达诉求/index.html"
+  - title: "法律依据"
+    url: "/06-法律依据/index.html"
+  - title: "真实案例"
+    url: "/07-真实案例/index.html"
+
+sidebar:
+  - title: "模块总览"
+    children:
+      - title: "内容索引"
+        url: "/index.html"
+      - title: "01 毕业证与学籍权益"
+        url: "/01-毕业证与学籍/index.html"
+        children:
+          - title: "学校以不发毕业证威胁学生怎么办"
+            url: "/01-毕业证与学籍/学校以不发毕业证威胁学生怎么办.html"
+      - title: "02 实习权益"
+        url: "/02-实习权益/index.html"
+      - title: "03 证据保存"
+        url: "/03-证据保存/index.html"
+      - title: "04 投诉与申诉"
+        url: "/04-投诉与申诉/index.html"
+      - title: "05 共同表达诉求"
+        url: "/05-共同表达诉求/index.html"
+      - title: "06 法律依据"
+        url: "/06-法律依据/index.html"
+      - title: "07 真实案例"
+        url: "/07-真实案例/index.html"
+  - title: "项目规范"
+    children:
+      - title: "规范索引"
+        url: "/meta/index.html"
+      - title: "信息核实标准"
+        url: "/meta/信息核实标准.html"
+      - title: "法律内容审核规范"
+        url: "/meta/法律内容审核规范.html"
+      - title: "隐私保护规范"
+        url: "/meta/隐私保护规范.html"
+      - title: "许可证方案"
+        url: "/meta/许可证方案.html"
+      - title: "第二阶段审校报告"
+        url: "/meta/第二阶段审校报告.html"

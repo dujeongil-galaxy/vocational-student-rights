@@ -1,11 +1,19 @@
 ---
-title: "02 实习权益"
-description: |-
-职校生权益保护指南 · 本模块说明
-permalink: "/02-实习权益/index.html"
+layout: default
+title: 02 实习权益
+description: 实习期间的工时、报酬、安全与协议履行问题的处理路径。
+permalink: /02-实习权益/index.html
+nav_order: 20
 ---
-
 # 02 实习权益
+
+<div class="module-banner mb-purple">
+  <div class="module-banner__num">02</div>
+  <div class="module-banner__text">
+    <strong>实习权益</strong>
+    <span>强制实习的边界、三方主体各自的责任、报酬与工时、实际用工单位的核实</span>
+  </div>
+</div>
 
 本模块处理职业学校学生在实习环节遇到的强制安排、岗位不符、报酬不足、超时用工、证件被扣等问题。
 

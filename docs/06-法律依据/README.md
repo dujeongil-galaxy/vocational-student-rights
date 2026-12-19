@@ -1,13 +1,19 @@
 ---
-title: "06 法律依据"
-description: |-
-职校生权益保护指南 · 本模块说明
-permalink: "/06-法律依据/index.html"
+layout: default
+title: 06 法律依据
+description: 法律、部门规章与规范性文件的原文摘录与适用说明。
+permalink: /06-法律依据/index.html
+nav_order: 60
 ---
-
-
-
 # 06 法律依据
+
+<div class="module-banner mb-red">
+  <div class="module-banner__num">06</div>
+  <div class="module-banner__text">
+    <strong>法律依据</strong>
+    <span>法规原文摘录、生效时间与官方发布链接，全站引用的唯一来源库</span>
+  </div>
+</div>
 
 本模块是全站引用的**唯一来源库**。其他篇目中的条文引用，应指向本模块的对应条目，避免同一法条在不同篇目出现不同表述。
 
@@ -341,4 +347,3 @@ permalink: "/06-法律依据/index.html"
 2. 摘录时省略中间内容的，用「……」标明，不得无标记跳读；
 3. 法规修订后，旧条文的摘录**不得直接删除**，应移入「历史版本」小节并标注失效日期，便于读者理解沿革；
 4. 每季度检查一次链接有效性。
-*（内容由AI生成，仅供参考）*
