@@ -21,8 +21,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Download repository source
+        run: |
+          set -euo pipefail
+          curl -fsSL "https://codeload.github.com/${GITHUB_REPOSITORY}/tar.gz/${GITHUB_SHA}" -o "$RUNNER_TEMP/src.tar.gz"
+          tar xzf "$RUNNER_TEMP/src.tar.gz" -C "$GITHUB_WORKSPACE" --strip-components=1
+          test -d "$GITHUB_WORKSPACE/docs"
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
