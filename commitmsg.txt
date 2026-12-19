@@ -1,6 +1,0 @@
-fix(pages): 为目录首页与 06 模块 README 增加 permalink
-
-docs/README.md 与 docs/06-法律依据/README.md 顶部含 AIGC front matter，Jekyll 将其输出为
-README.html，不再由 jekyll-readme-index 转成 index.html，导致站点根地址与 06 模块目录返回 404。
-本次仅在原 front matter 中各追加一行 permalink，使其分别输出 index.html；
-AIGC 元数据、正文、法律条文与其他文件均未改动。
