@@ -1,3 +1,14 @@
+---
+AIGC:
+    Label: "1"
+    ContentProducer: 001191440300708461136T1XGW3
+    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_1f9b9fa7fba511f1b7a2525400f8a581
+    ReservedCode1: AiOU/K7vWqxMhiPfoPYR+lwluUNv1fvDrg8dQt86xSFnZlH1yYrETFwVqQxWswAIeuJ/Zr1khQ0BM5UshQsysuQCHdEFoOiYY5/bUcAdMLDPeOMV5r1nLKVTEKe9SnpoR+VaP/IYZa8YzJzaU+WRlevKm6dQgg69+EWRgzhPq25Sixt9A6sfrA93Pho=
+    ContentPropagator: 001191440300708461136T1XGW3
+    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_1f9b9fa7fba511f1b7a2525400f8a581
+    ReservedCode2: AiOU/K7vWqxMhiPfoPYR+lwluUNv1fvDrg8dQt86xSFnZlH1yYrETFwVqQxWswAIeuJ/Zr1khQ0BM5UshQsysuQCHdEFoOiYY5/bUcAdMLDPeOMV5r1nLKVTEKe9SnpoR+VaP/IYZa8YzJzaU+WRlevKm6dQgg69+EWRgzhPq25Sixt9A6sfrA93Pho=
+---
+
 # 内容索引
 
 本目录存放《职校生权益保护指南》的全部正文。按问题类型分为 7 个模块，另有 1 个规范模块。
@@ -13,7 +24,7 @@
 | 05 | [共同表达诉求](05-共同表达诉求/) | 联名反映、推选代表、材料整理，以及合法行为与违法行为的边界 |
 | 06 | [法律依据](06-法律依据/) | 法规原文摘录、生效时间、官方发布链接 |
 | 07 | [真实案例](07-真实案例/) | 经核实的事件，按四类信息分列 |
-| — | [项目规范](meta/) | 信息核实标准、隐私保护规范 |
+| — | [项目规范](meta/) | 信息核实标准、隐私保护规范、法律内容审核规范、许可证方案 |
 
 ## 已发布篇目
 
@@ -50,8 +61,9 @@
 | 03 | 框架已建，正文待补充 |
 | 04 | 框架已建，正文待补充 |
 | 05 | 框架已建，正文待补充 |
-| 06 | 法规清单已建，逐条摘录待补充 |
+| 06 | 法规清单与主要条文摘录已建，待补项见模块 README「待补充清单」 |
 | 07 | 收录标准已建，案例待补充 |
 | meta | 已发布 |
 
 标注为「待补充」的目录，其 README 中写明了计划篇目与撰写要求，欢迎认领。
+*（内容由AI生成，仅供参考）*
