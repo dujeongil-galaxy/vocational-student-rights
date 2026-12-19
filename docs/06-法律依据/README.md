@@ -1,6 +1,11 @@
 ---
+title: "06 法律依据"
+description: |-
+职校生权益保护指南 · 本模块说明
 permalink: "/06-法律依据/index.html"
 ---
+
+
 
 # 06 法律依据
 

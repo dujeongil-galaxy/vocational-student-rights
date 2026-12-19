@@ -1,0 +1,37 @@
+# ---- 全站导航结构（just-the-docs） -------------------------------------------
+# 说明：此处为手动维护的结构化导航树；站点侧边栏由本文件驱动。
+#       线上地址均以 docs/ 相对路径为准（如 /01-毕业证与学籍/xxx.html）。
+
+items:
+  - text: "首页"
+    url: "/home/"
+  - text: "内容索引"
+    url: "/index.html"
+  - text: "模块总览"
+    type: separator
+  - text: "01 毕业证与学籍"
+    url: "/01-毕业证与学籍/index.html"
+    children:
+      - text: "学校以不发毕业证威胁学生怎么办？"
+        url: "/01-毕业证与学籍/学校以不发毕业证威胁学生怎么办.html"
+  - text: "02 实习权益"
+    url: "/02-实习权益/index.html"
+  - text: "03 证据保存"
+    url: "/03-证据保存/index.html"
+  - text: "04 投诉与申诉"
+    url: "/04-投诉与申诉/index.html"
+  - text: "05 共同表达诉求"
+    url: "/05-共同表达诉求/index.html"
+  - text: "06 法律依据"
+    url: "/06-法律依据/index.html"
+  - text: "07 真实案例"
+    url: "/07-真实案例/index.html"
+  - text: "项目规范"
+    url: "/meta/index.html"
+  - text: ""
+    type: separator
+  - text: "关于本项目"
+    url: "/CONTRIBUTING/"
+  - text: "返回仓库主页"
+    url: "https://github.com/dujeongil-galaxy/vocational-student-rights"
+    external: true

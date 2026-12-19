@@ -1,0 +1,125 @@
+/* ==========================================================================
+   Custom skin for vocational-student-rights (just-the-docs)
+   Theme colour palette: deep indigo / navy primary + neutral grey background
+   ========================================================================== */
+
+/* ---------- colour variables -------------------------------------------- */
+$primary-color:       #1e3a8a !default;   /* 深蓝（主色） */
+$primary-hover:       #2563eb !default;   /* 靛蓝亮色 */
+$accent-color:        #f59e0b !default;    /* 琥珀点缀 */
+$body-bg:             #f5f5f7 !default;    /* 中性灰背景 */
+$sidebar-bg:          #ffffff !default;
+$text-base-color:     #374151 !default;
+$link-color:          #1d4ed8 !default;
+$link-color-dark:     #1e3a8a !default;
+$table-border:        #e5e7eb !default;
+
+/* override core vars where needed */
+$nav-child-indent:    1em;
+$search-result-preview-bg: transparent;
+
+/* ---- global ----------------------------------------------------------- */
+body {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: $text-base-color;
+}
+
+h1, h2, h3, h4 { color: var(--heading-color); }
+h1 { line-height: 1.35; }
+h2 { border-bottom: 2px solid rgba($primary-color,.12); padding-bottom: .3em; margin-top: 1.6em; }
+h3 { margin-top: 1.4em; }
+p { margin-bottom: 1em; }
+
+/* ---- links ------------------------------------------------------------ */
+a:not(.btn) { color: $link-color; text-decoration: underline; }
+a:hover { color: $primary-hover; }
+a.btn, button { transition: background .2s ease, box-shadow .2s ease; }
+
+/* ---- tables ---------------------------------------------------------- */
+table { width: 100%; border-collapse: collapse; margin-bottom: 1.2rem; }
+th { background: $primary-color; color: #fff; padding: .55em .7em; text-align: left; }
+td { padding: .5em .7em; vertical-align: top; border-bottom: 1px solid $table-border; }
+tbody tr:nth-child(even) td { background: rgba(0,0,0,.025); }
+
+/* ---- code / pre ------------------------------------------------------- */
+code { background: #fafafa; border-radius: 4px; padding: .15em .35em; font-size: .95em; }
+pre { background: #1e1e1e; color: #e5e5e5; padding: 1em; overflow-x: auto; border-radius: 6px; }
+pre code { background: none; color: inherit; padding: 0; }
+.highlighter-rouge code { background: #fafafa; }
+
+/* ---- blockquote ------------------------------------------------------- */
+blockquote {
+  border-left: 4px solid $primary-color;
+  margin: 1em 0;
+  padding: .6em 1em;
+  background: rgba(30,58,138,.04);
+  color: #1e3a8a;
+  font-style: normal;
+}
+blockquote p:last-child { margin-bottom: 0; }
+
+/* ---- hero / summary strip on every doc ---------------------------------- */
+.hero-strip {
+  position: relative;
+  margin-top: -1.4rem;
+  padding: 1.6em 2em 1.4em;
+  background: linear-gradient(135deg, $primary-color 0%, darken($primary-color,10%) 100%);
+  color: #fff;
+  border-radius: 0 0 8px 8px;
+}
+.hero-strip h1 { color: #fff; margin: 0; font-weight: 700; }
+.hero-strip p.hero-sub { color: rgba(255,255,255,.88); margin: .3em 0 0; font-size: 1.05rem; }
+
+/* ---- module-banner (used inside module READMEs) ------------------------- */
+.module-banner {
+  display: flex; align-items: center; gap: .9em;
+  padding: 1.1em 1.3em; margin-bottom: 1.4em;
+  border-left: 5px solid; border-radius: 6px;
+  background: rgba(0,0,0,.03);
+}
+.module-banner--blue   { --bc: #1e3a8a; }
+.module-banner--purple { --bc: #7c3aed; }
+.module-banner--orange { --bc: #ea580c; }
+.module-banner--cyan   { --bc: #0891b2; }
+.module-banner--pink   { --bc: #be185d; }
+.module-banner--red    { --bc: #b91c1c; }
+.module-banner--indigo { --bc: #4f46e5; }
+.module-banner__icon { flex-shrink: 0; width: 2.4em; height: 2.4em; border-radius: 6px;
+                       background: var(--bc); color: #fff; display:flex; align-items:center; justify-content:center;
+                       font-style:normal; font-size:.85em; letter-spacing:-.02em; }
+.module-banner__text strong { display:block; color: var(--bc); font-size:1.1em; }
+.module-banner__text span { color:#6b7280; font-size:.95em; }
+
+/* ---- homepage card-grid ----------------------------------------------- */
+.card-grid { display:grid; gap: 1.1rem; grid-template-columns: repeat(auto-fill,minmax(240px,1fr)); margin-bottom: 1.4rem; }
+.card {
+  background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.3em 1.2em;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  position:relative; overflow:hidden;
+}
+.card:hover { transform:translateY(-3px); box-shadow: 0 6px 18px rgba(0,0,0,.08); border-color: var(--card-accent,#c0c0c0); }
+[data-color]::before { content:''; position:absolute; inset:0 0 auto auto; width:4px; height:100%; background:var(--card-accent); opacity:.85; }
+.card-icon { font-size:1.6em; margin-bottom:.4em; }
+.card h3 { margin:.1em 0 .35em; font-size:1.15em; }
+.card h3 a { color:$link-color-dark; }
+.card-meta { margin-top:.6em; display:flex; gap:.45em; flex-wrap:wrap; }
+.badge { display:inline-block; padding:.15em .55em; border-radius:999px; font-size:.82em; font-weight:600; }
+.badge--green { background:#dcfce7;color:#166534; }
+.badge--gray  { background:#f3f4f6;color:#4b5563; }
+
+/* ---- published-card variant (homepage cards with existing content) ------ */
+.card.published { border-color: rgba(22,101,52,.25); }
+
+/* ---- back-to-top button ----------------------------------------------- */
+.back-to-top {
+  position:fixed; bottom:2.4rem; right:2.4rem; z-index:50;
+  width:2.6rem;height:2.6rem;border-radius:50%;border:none;cursor:pointer;
+  background:rgba(30,58,138,.88);color:#fff;font-size:1.1rem;line-height:1;
+  box-shadow:0 2px 10px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.back-to-top.show { opacity:1; pointer-events:auto; transform:scale(1); }
+.back-to-top:hover { background:rgba(30,58,138,1); transform:scale(1.08); }
+
+/* ---- fix for main-content max-width so wide tables don't break --------- */
+.main-content { word-wrap: break-word; }

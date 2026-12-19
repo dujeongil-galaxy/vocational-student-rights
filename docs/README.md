@@ -1,6 +1,11 @@
 ---
+title: "内容索引"
+description: |-
+职校生权益保护指南 · 本模块说明
 permalink: "/index.html"
 ---
+
+
 
 # 内容索引
 

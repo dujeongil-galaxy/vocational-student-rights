@@ -1,0 +1,20 @@
+title: "职校生权益保护指南"
+description: >-
+  面向职业学校学生的实用维权知识手册，按问题类型分模块组织，提供判断标准、处理流程与法律依据原文摘录。
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "" # the base hostname & protocol for your site, e.g. http://example.com
+
+# ---- Just-the-docs defaults --------------------------------------------------
+theme: null
+remote_theme: just-the-docs/just-the-docs
+plugins: [jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+aux_links: {}
+
+# ---- navigation -------------------------------------------------------------
+nav_external_links: []
+nav_footer_content: |
+  © 2024–2026 职校生权益保护指南 contributors · CC BY-SA 4.0
+# footer content is rendered from a partial; keep it minimal here
