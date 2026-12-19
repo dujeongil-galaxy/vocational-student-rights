@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_1d653521fba511f1a43d525400de82e7
-    ReservedCode1: nPfrDnD2PfYfiGn8pt/ABTwgA82QrGyZId0hU3rAIicL89hUWDfotMjwoys40bkCi8SZ+ornvbNscAM0iUDFJHReHtYChp1glX6IOjgTyXPnxAkShq1SaIYwfwXfp/Ch37Y17zWbnuiEi59Ie5Xp5puyDj9eCkQKOxfZP9zl+y6M/7jZCOOqUMdO7LI=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_1d653521fba511f1a43d525400de82e7
-    ReservedCode2: nPfrDnD2PfYfiGn8pt/ABTwgA82QrGyZId0hU3rAIicL89hUWDfotMjwoys40bkCi8SZ+ornvbNscAM0iUDFJHReHtYChp1glX6IOjgTyXPnxAkShq1SaIYwfwXfp/Ch37Y17zWbnuiEi59Ie5Xp5puyDj9eCkQKOxfZP9zl+y6M/7jZCOOqUMdO7LI=
----
-
 # 职校生权益保护指南
 
 > 面向中国职业学校学生及家长的公益性、开源权益指南。
@@ -129,4 +118,3 @@ AIGC:
 - 最近更新：2026-12-19
 
 欢迎通过 Issue 提交问题与建议，通过 Pull Request 参与内容完善。
-*（内容由AI生成，仅供参考）*

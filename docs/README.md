@@ -1,12 +1,4 @@
 ---
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_1f9b9fa7fba511f1b7a2525400f8a581
-    ReservedCode1: AiOU/K7vWqxMhiPfoPYR+lwluUNv1fvDrg8dQt86xSFnZlH1yYrETFwVqQxWswAIeuJ/Zr1khQ0BM5UshQsysuQCHdEFoOiYY5/bUcAdMLDPeOMV5r1nLKVTEKe9SnpoR+VaP/IYZa8YzJzaU+WRlevKm6dQgg69+EWRgzhPq25Sixt9A6sfrA93Pho=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_1f9b9fa7fba511f1b7a2525400f8a581
-    ReservedCode2: AiOU/K7vWqxMhiPfoPYR+lwluUNv1fvDrg8dQt86xSFnZlH1yYrETFwVqQxWswAIeuJ/Zr1khQ0BM5UshQsysuQCHdEFoOiYY5/bUcAdMLDPeOMV5r1nLKVTEKe9SnpoR+VaP/IYZa8YzJzaU+WRlevKm6dQgg69+EWRgzhPq25Sixt9A6sfrA93Pho=
 permalink: "/index.html"
 ---
 
@@ -67,4 +59,3 @@ permalink: "/index.html"
 | meta | 已发布 |
 
 标注为「待补充」的目录，其 README 中写明了计划篇目与撰写要求，欢迎认领。
-*（内容由AI生成，仅供参考）*

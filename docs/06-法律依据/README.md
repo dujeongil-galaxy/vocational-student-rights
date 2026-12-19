@@ -1,12 +1,4 @@
 ---
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 77840c0d10b9120e4d10f3d78a18c28a_21439319fba511f1a43d525400de82e7
-    ReservedCode1: Eryy9jJHSeVcmB9iNCifF42iffHUaFFViiZtzq1UZYHV0NH3Wn+VqCe8aY1ELUPrwSMokY0rHnVix1jWG753OqhEyK4Y0NYq4/YVyC4pUaxKjSFIEU2Mv/dYlBHGy0Itt9WuIfnMmoSd35A3FMSC9+tW0hMmdLoBftrThRDxiVMlYrZrpyvlFOLCFZ0=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 77840c0d10b9120e4d10f3d78a18c28a_21439319fba511f1a43d525400de82e7
-    ReservedCode2: Eryy9jJHSeVcmB9iNCifF42iffHUaFFViiZtzq1UZYHV0NH3Wn+VqCe8aY1ELUPrwSMokY0rHnVix1jWG753OqhEyK4Y0NYq4/YVyC4pUaxKjSFIEU2Mv/dYlBHGy0Itt9WuIfnMmoSd35A3FMSC9+tW0hMmdLoBftrThRDxiVMlYrZrpyvlFOLCFZ0=
 permalink: "/06-法律依据/index.html"
 ---
 
@@ -344,4 +336,3 @@ permalink: "/06-法律依据/index.html"
 2. 摘录时省略中间内容的，用「……」标明，不得无标记跳读；
 3. 法规修订后，旧条文的摘录**不得直接删除**，应移入「历史版本」小节并标注失效日期，便于读者理解沿革；
 4. 每季度检查一次链接有效性。
-*（内容由AI生成，仅供参考）*
