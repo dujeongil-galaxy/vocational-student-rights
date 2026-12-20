@@ -665,7 +665,7 @@ html[data-theme="dark"] {
 // ============================================================================
 $nav-w: 288px;
 $toc-w: 240px;
-$desk-max: 1200px;
+$desk-max: 1400px;
 
 @media (min-width: 64rem) {
   // 1) 顶栏占位：改由 body 让位，消除 .main 内部 56px 空白带
@@ -704,9 +704,17 @@ $desk-max: 1200px;
     padding-right: 0 !important;
   }
 
-  // 3) 主题自带搜索头：桌面端搜索已在侧栏，隐藏主内容区的空 header，避免顶部空隙
-  .main-header { display: none !important; }
-  .search-input-wrap { max-width: 420px; }
+  // 3) 主题搜索头：桌面端收紧为左对齐紧凑搜索条，保留搜索功能
+  .main-header {
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 1.05rem 0 .1rem !important;
+    border-bottom: none !important;
+    background: transparent !important;
+  }
+  .main-header .search { max-width: 400px; }
+  .search-input-wrap { max-width: 400px; }
+  .search-input { height: 38px !important; font-size: .94rem !important; }
 
   // 4) 正文与右侧目录：双栏栅格，整体居中
   .main-content-wrap {
@@ -745,13 +753,15 @@ $desk-max: 1200px;
   }
 
   // 7) 宽表格：横向滚动容器，避免撑破正文
-  .table-wrap {
+  .main-content table { font-size: .95rem; }
+  .table-wrap, .table-wrapper {
     width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     margin: 1.3em 0 1.6em;
   }
-  .main-content .table-wrap > table {
+  .main-content .table-wrap > table,
+  .main-content .table-wrapper > table {
     margin: 0;
     min-width: 100%;
   }
