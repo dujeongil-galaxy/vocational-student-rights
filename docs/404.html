@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>页面不存在 | 职校生权益指南</title>
+<style>
+  :root{
+    --brand:#1e3a8a; --brand-soft:#eef2ff; --ink:#1f2430; --muted:#5b6472;
+    --bg:#f4f5f7; --card:#ffffff; --line:#e3e6ec;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --brand:#93b4ff; --brand-soft:#1b2440; --ink:#e7ebf3; --muted:#a3adbd;
+           --bg:#12151c; --card:#1a1f29; --line:#2a3140; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    background:var(--bg); color:var(--ink); padding:24px;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    line-height:1.85;
+  }
+  .wrap{max-width:640px; width:100%}
+  .code{font-size:64px; font-weight:800; letter-spacing:.04em; color:var(--brand); line-height:1}
+  h1{font-size:22px; margin:12px 0 8px}
+  p{margin:0 0 20px; color:var(--muted); font-size:15px}
+  .links{display:flex; flex-wrap:wrap; gap:10px; margin-top:8px}
+  a{
+    display:inline-block; padding:9px 16px; border-radius:8px; text-decoration:none;
+    border:1px solid var(--line); background:var(--card); color:var(--brand);
+    font-size:14px; transition:border-color .15s, background .15s;
+  }
+  a:hover,a:focus{border-color:var(--brand); background:var(--brand-soft)}
+  a.primary{background:var(--brand); border-color:var(--brand); color:#fff}
+  @media (prefers-color-scheme: dark){ a.primary{color:#0d1016} }
+  .tip{margin-top:22px; font-size:13px; color:var(--muted)}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="code">404</div>
+    <h1>这个页面不存在</h1>
+    <p>链接可能已经改动，或者地址输入有误。可以从下面的入口重新进入。</p>
+    <nav class="links">
+      <a class="primary" href="/vocational-student-rights/">返回首页</a>
+      <a href="/vocational-student-rights/01-%E6%AF%95%E4%B8%9A%E8%AF%81%E4%B8%8E%E5%AD%A6%E7%B1%8D/">毕业证与学籍</a>
+      <a href="/vocational-student-rights/02-%E5%AE%9E%E4%B9%A0%E6%9D%83%E7%9B%8A/">实习权益</a>
+      <a href="/vocational-student-rights/03-%E8%AF%81%E6%8D%AE%E4%BF%9D%E5%AD%98/">证据保存</a>
+      <a href="/vocational-student-rights/04-%E6%8A%95%E8%AF%89%E4%B8%8E%E7%94%B3%E8%AF%89/">投诉与申诉</a>
+      <a href="/vocational-student-rights/05-%E5%85%B1%E5%90%8C%E8%A1%A8%E8%BE%BE%E8%AF%89%E6%B1%82/">共同表达诉求</a>
+      <a href="/vocational-student-rights/06-%E6%B3%95%E5%BE%8B%E4%BE%9D%E6%8D%AE/">法律依据</a>
+      <a href="/vocational-student-rights/07-%E7%9C%9F%E5%AE%9E%E6%A1%88%E4%BE%8B/">真实案例</a>
+    </nav>
+    <p class="tip">如果是从旧链接跳转过来的，可以尝试把地址里的 README.html 去掉。</p>
+  </main>
+</body>
+</html>
