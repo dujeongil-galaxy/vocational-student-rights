@@ -281,8 +281,18 @@ body {
 }
 
 @media (max-width: 49.99rem) {
-  .side-bar { top: 56px; height: calc(100% - 56px); }
   .vsr-topbar__links { display: none; }
+}
+
+// 移动端（< 50rem）：侧栏为流式堆叠（position: static），top/height 不生效，
+// 改用 margin 让出固定顶栏高度，避免站点标题与导航项被顶栏遮挡、重叠
+@media (max-width: 49.99rem) {
+  .side-bar {
+    margin-top: 56px;
+    max-height: calc(100vh - 56px);
+    overflow-y: auto;
+  }
+  .main, #top.main { padding-top: 0 !important; }
 }
 
 // ---- 侧边栏美化 --------------------------------------------------------------
