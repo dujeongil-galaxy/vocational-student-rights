@@ -293,6 +293,13 @@
       if (e.key === "Escape") closePanel();
     });
 
+    // 主题 updateSearchFocus 在 relatedTarget 为 null 时会读 null.id 报错，此处拦截该路径
+    document.addEventListener("focusout", function (e) {
+      if (e.target === input && !e.relatedTarget && e.stopPropagation) {
+        e.stopPropagation();
+      }
+    }, true);
+
     var overlay = document.querySelector(".search-overlay");
     if (overlay) overlay.addEventListener("click", closePanel);
   }
