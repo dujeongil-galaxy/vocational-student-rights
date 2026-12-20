@@ -120,7 +120,9 @@
     });
 
     box.appendChild(ul);
-    document.body.appendChild(box);
+    var host = content.parentElement;
+    if (!host || !/(^|\s)main-content-wrap(\s|$)/.test(host.className || "")) host = document.body;
+    host.appendChild(box);
 
     if (!("IntersectionObserver" in window)) return;
 
@@ -156,8 +158,24 @@
     onScroll();
   }
 
+  /* ---------- 宽表格横向滚动容器 ---------- */
+  function wrapTables() {
+    var content = document.querySelector(".main-content");
+    if (!content) return;
+    var tables = content.querySelectorAll("table");
+    Array.prototype.forEach.call(tables, function (t) {
+      var p = t.parentElement;
+      if (p && /(^|\s)table-wrap(\s|$)/.test(p.className || "")) return;
+      var box = document.createElement("div");
+      box.className = "table-wrap";
+      p.insertBefore(box, t);
+      box.appendChild(t);
+    });
+  }
+
   function init() {
     buildTopbar();
+    wrapTables();
     buildToc();
     buildBackTop();
   }
