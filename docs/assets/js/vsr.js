@@ -176,11 +176,133 @@
     onScroll();
   }
 
+  // ---- 站内搜索增强：lunr 无中文分词，改为子串检索，并在清空时关闭结果面板 ----
+  function initSearch() {
+    var input = document.getElementById("search-input");
+    var panel = document.getElementById("search-results");
+    if (!input || !panel) return;
+
+    var docsData = null;
+    var loading = false;
+    var pending = null;
+
+    function closePanel() {
+      panel.innerHTML = "";
+      panel.style.display = "none";
+      document.documentElement.classList.remove("search-active");
+    }
+
+    function openPanel() {
+      panel.style.display = "";
+      document.documentElement.classList.add("search-active");
+    }
+
+    function loadDocs(cb) {
+      if (docsData) return cb();
+      pending = cb;
+      if (loading) return;
+      loading = true;
+      var xhr = new XMLHttpRequest();
+      xhr.open("GET", (window.VSR_CFG && VSR_CFG.base ? VSR_CFG.base : "") + "/assets/js/search-data.json");
+      xhr.onload = function () {
+        try {
+          var raw = JSON.parse(xhr.responseText);
+          docsData = [];
+          Object.keys(raw).forEach(function (k) { docsData.push(raw[k]); });
+        } catch (e) {
+          docsData = [];
+        }
+        loading = false;
+        if (pending) { var f = pending; pending = null; f(); }
+      };
+      xhr.onerror = function () { loading = false; docsData = []; };
+      xhr.send();
+    }
+
+    function score(doc, terms) {
+      var t = (doc.title || "").toLowerCase();
+      var d = (doc.doc || "").toLowerCase();
+      var c = (doc.content || "").toLowerCase();
+      var s = 0;
+      for (var i = 0; i < terms.length; i++) {
+        var term = terms[i];
+        var inTitle = t.indexOf(term) > -1;
+        var inDoc = d.indexOf(term) > -1;
+        var inBody = c.indexOf(term) > -1;
+        if (!inTitle && !inDoc && !inBody) return -1;
+        if (inTitle) s += 6;
+        if (inDoc) s += 2;
+        if (inBody) s += 1;
+      }
+      return s;
+    }
+
+    function render(hits, q) {
+      panel.innerHTML = "";
+      openPanel();
+      if (!hits.length) {
+        var none = document.createElement("div");
+        none.classList.add("search-no-result");
+        none.innerText = "没有找到与“" + q + "”相关的内容";
+        panel.appendChild(none);
+        return;
+      }
+      var list = document.createElement("ul");
+      list.classList.add("search-results-list");
+      hits.slice(0, 10).forEach(function (doc) {
+        var li = document.createElement("li");
+        li.classList.add("search-results-list-item");
+        var a = document.createElement("a");
+        a.classList.add("search-result");
+        a.setAttribute("href", doc.url);
+        var title = document.createElement("div");
+        title.classList.add("search-result-title");
+        title.textContent = doc.title || doc.doc || "";
+        var parent = document.createElement("div");
+        parent.classList.add("search-result-doc-title");
+        parent.textContent = doc.doc || "";
+        if (doc.doc && doc.doc !== doc.title) title.appendChild(parent);
+        a.appendChild(title);
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      panel.appendChild(list);
+    }
+
+    function runSearch(q) {
+      var terms = q.toLowerCase().split(/\s+/).filter(function (x) { return x; });
+      var hits = [];
+      (docsData || []).forEach(function (doc) {
+        var s = score(doc, terms);
+        if (s >= 0) hits.push({ doc: doc, s: s });
+      });
+      hits.sort(function (a, b) { return b.s - a.s; });
+      render(hits.map(function (h) { return h.doc; }), q);
+    }
+
+    // 捕获阶段接管，避免主题 lunr 覆盖中文结果
+    document.addEventListener("input", function (e) {
+      if (e.target !== input) return;
+      if (e.stopPropagation) e.stopPropagation();
+      var q = (input.value || "").trim();
+      if (!q) { closePanel(); return; }
+      loadDocs(function () { runSearch(q); });
+    }, true);
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") closePanel();
+    });
+
+    var overlay = document.querySelector(".search-overlay");
+    if (overlay) overlay.addEventListener("click", closePanel);
+  }
+
   function init() {
     buildTopbar();
     wrapTables();
     buildToc();
     buildBackTop();
+    initSearch();
   }
 
   initTheme();

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="职校生权益保护指南">
+  <rect width="64" height="64" rx="14" fill="#1E3A8A"/>
+  <path d="M32 12l16 6v11c0 10-6.6 18.2-16 23-9.4-4.8-16-13-16-23V18l16-6z" fill="none" stroke="#E3E6EC" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M25 33l5 5 10-11" fill="none" stroke="#E3E6EC" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
