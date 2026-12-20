@@ -54,6 +54,11 @@ body {
     border-bottom: 3px solid rgba($primary, .18);
     letter-spacing: -.01em;
   }
+  // 主标题被 fitHeadline 缩到下限仍放不下时，退回折行
+  h1.vsr-h1-wrap {
+    white-space: normal;
+    word-break: break-word;
+  }
   h2 {
     font-size: 1.35rem;
     color: $ink;

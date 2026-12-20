@@ -304,12 +304,98 @@
     if (overlay) overlay.addEventListener("click", closePanel);
   }
 
+  // 主标题固定单行：按可用宽度等比缩小字号；缩到下限仍放不下才允许折行
+  var MIN_HEADLINE = 15;
+
+  // scrollWidth 会取整且受绝对定位元素干扰，这里用 Range 量真实文本宽度
+  function textWidthOf(el) {
+    var range = document.createRange();
+    range.selectNodeContents(el);
+    var w = range.getBoundingClientRect().width;
+    if (range.detach) range.detach();
+    return w;
+  }
+
+  function fitHeadline() {
+    var h = document.querySelector(".main-content h1");
+    if (!h) return;
+
+    h.classList.remove("vsr-h1-wrap");
+    h.style.removeProperty("font-size");
+    h.style.removeProperty("white-space");
+
+    var base = parseFloat(window.getComputedStyle(h).fontSize) || 0;
+    var avail = h.clientWidth;
+    if (!base || !avail) return;
+
+    // 锚点图标是绝对定位的装饰元素，不参与单行判定，测量时临时排除
+    var anchor = h.querySelector(".anchor-heading");
+    var prevDisp = anchor ? anchor.style.display : null;
+    if (anchor) anchor.style.display = "none";
+
+    h.style.setProperty("white-space", "nowrap", "important");
+
+    if (textWidthOf(h) > avail) {
+      // 标题里可能含固定宽度元素，单次按比例换算不准，改为迭代收敛
+      for (var i = 0; i < 8; i++) {
+        var cur = parseFloat(window.getComputedStyle(h).fontSize) || 0;
+        var need = textWidthOf(h);
+        if (!cur || need <= avail || cur <= MIN_HEADLINE) break;
+        var next = Math.floor(cur * (avail / need) * 0.99 * 10) / 10;
+        if (next < MIN_HEADLINE) next = MIN_HEADLINE;
+        h.style.setProperty("font-size", next + "px", "important");
+      }
+
+      if (textWidthOf(h) > avail) {
+        // 缩到下限仍放不下，恢复折行避免裁字
+        h.style.removeProperty("white-space");
+        if (base > MIN_HEADLINE) {
+          h.style.setProperty("font-size", MIN_HEADLINE + "px", "important");
+        } else {
+          h.style.removeProperty("font-size");
+        }
+        h.classList.add("vsr-h1-wrap");
+      }
+    } else {
+      // 单行本来就放得下，恢复默认换行策略
+      h.style.removeProperty("white-space");
+    }
+
+    if (anchor) anchor.style.display = prevDisp || "";
+  }
+
+  var _fitTimer = null;
+  function fitHeadlineSoon() {
+    if (_fitTimer) window.clearTimeout(_fitTimer);
+    _fitTimer = window.setTimeout(fitHeadline, 80);
+  }
+
+  function watchHeadline() {
+    fitHeadline();
+    window.addEventListener("resize", fitHeadlineSoon);
+    window.addEventListener("orientationchange", fitHeadlineSoon);
+    if (window.ResizeObserver) {
+      var box = document.querySelector(".main-content");
+      if (box) {
+        var lastW = -1;
+        new window.ResizeObserver(function (entries) {
+          // 只关心宽度变化，避免改字号导致高度回流时自我触发循环
+          var w = Math.round(entries[0].contentRect.width);
+          if (w === lastW) return;
+          lastW = w;
+          fitHeadlineSoon();
+        }).observe(box);
+      }
+    }
+  }
+
   function init() {
     buildTopbar();
     wrapTables();
     buildToc();
     buildBackTop();
     initSearch();
+    watchHeadline();
   }
 
   initTheme();
