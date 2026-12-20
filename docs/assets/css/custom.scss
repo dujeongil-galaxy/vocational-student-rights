@@ -696,16 +696,16 @@ $desk-max: 1200px;
     .site-header { padding-top: 1rem !important; }
     .nav-list-link { white-space: normal; }
   }
-  .main { margin-left: $nav-w !important; }
-
-  // 3) 主题自带搜索头：限高限宽，修正顶栏失衡
-  .main-header {
-    min-height: 0 !important;
-    height: auto !important;
-    padding: 1.1rem 0 .2rem !important;
-    border-bottom: none !important;
-    background: transparent !important;
+  .main {
+    margin-left: $nav-w !important;
+    width: calc(100% - #{$nav-w}) !important;
+    max-width: none !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
+
+  // 3) 主题自带搜索头：桌面端搜索已在侧栏，隐藏主内容区的空 header，避免顶部空隙
+  .main-header { display: none !important; }
   .search-input-wrap { max-width: 420px; }
 
   // 4) 正文与右侧目录：双栏栅格，整体居中
