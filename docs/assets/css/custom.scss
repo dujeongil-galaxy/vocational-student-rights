@@ -335,7 +335,7 @@ body {
     white-space: nowrap;
     min-width: 0;
     width: 100%;
-    padding-right: .5rem;
+    padding-right: .25rem;
     &:hover { text-decoration: none; }
   }
   .nav-list .nav-list-item {
@@ -363,6 +363,12 @@ body {
     background: #fbfbfd;
     &:focus { border-color: $primary-bright; box-shadow: 0 0 0 2px rgba($primary-bright, .15); }
   }
+}
+
+// 桌面侧栏：站点标题单行兜底。288px 侧栏下 22px 可整行放下，纯 CSS 生效，不依赖 JS；
+// 更窄的容器由 vsr.js 的 fitSiteTitle() 继续等比缩字。
+@media (min-width: 50rem) {
+  .side-bar .site-title { font-size: 22px !important; }
 }
 
 // ============================================================================
