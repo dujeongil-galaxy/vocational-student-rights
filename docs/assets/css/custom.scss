@@ -18,12 +18,19 @@ $text:           #333c4d;
 $text-soft:      #616b7d;
 
 // ---- 基础 ------------------------------------------------------------------
+// 不强制改写用户字号偏好，但避免移动端二次自动放大
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   background: $bg;
   color: $text;
   font-size: 1.02rem;
   line-height: 1.85;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
 .main-content {
@@ -194,8 +201,9 @@ body {
   z-index: 400;
   display: flex;
   align-items: center;
-  gap: 1.4rem;
-  padding: 0 1.1rem;
+  gap: 10px;
+  padding: 0 12px;
+  overflow: hidden;
   background: linear-gradient(100deg, $ink 0%, $primary 62%, #24479b 100%);
   box-shadow: 0 2px 10px rgba(15, 37, 87, .18);
 
@@ -205,25 +213,36 @@ body {
     gap: .55rem;
     color: #fff;
     font-weight: 700;
-    font-size: .98rem;
+    font-size: 15px;
     letter-spacing: .01em;
     white-space: nowrap;
     text-decoration: none;
     border: none;
+    min-width: 0;
     &:hover { color: #fff; border: none; }
+
+    // 站点名过长或用户放大字号时省略，不撑破顶栏
+    > span:not(.vsr-topbar__mark) {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
   }
 
   &__mark {
-    width: 26px; height: 26px;
+    // 固定像素字号 + 自适应宽度：用户放大根字号时 "VSR" 不会被 26px 方框裁切
+    width: auto; min-width: 26px; height: 26px;
+    padding: 0 3px;
+    box-sizing: border-box;
     border-radius: 6px;
     background: rgba(255, 255, 255, .16);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: .72rem;
+    font-size: 11px;
     font-weight: 700;
     letter-spacing: 0;
-    flex-shrink: 0;
+    flex: 0 0 auto;
   }
 
   &__links {
@@ -257,7 +276,7 @@ body {
     border: 1px solid rgba(255, 255, 255, .28);
     background: rgba(255, 255, 255, .1);
     color: #fff;
-    font-size: .8rem;
+    font-size: 12px;
     line-height: 1;
     cursor: pointer;
     display: inline-flex;
@@ -439,7 +458,8 @@ body {
 // ============================================================================
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  // min(..., 100%) 约束：用户放大根字号时 rem 变大，避免网格撑破视口
+  grid-template-columns: repeat(auto-fill, minmax(unquote("min(15.5rem, 100%)"), 1fr));
   gap: 1rem;
   margin: 1.4rem 0 2rem;
 }
@@ -758,7 +778,7 @@ $desk-max: 1400px;
 
   // 6) 首页卡片：宽屏充分利用横向空间
   .card-grid {
-    grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(unquote("min(19rem, 100%)"), 1fr));
     gap: 1.2rem;
   }
 
