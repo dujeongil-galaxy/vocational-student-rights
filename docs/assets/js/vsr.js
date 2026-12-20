@@ -370,10 +370,45 @@
     _fitTimer = window.setTimeout(fitHeadline, 80);
   }
 
+  // 侧栏站点标题：必须单行（如「职校生权益保护指南」不能把「指南」折到第二行）。
+  // 宽度由 CSS 锁在侧栏内，这里只在放不下时按可用宽度等比缩小字号，并留 3% 余量。
+  var MIN_SITETITLE = 13;
+  function fitSiteTitle() {
+    var t = document.querySelector(".side-bar .site-title");
+    if (!t) return;
+    t.style.removeProperty("font-size");
+    var cs = window.getComputedStyle(t);
+    var base = parseFloat(cs.fontSize) || 0;
+    var avail = t.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0);
+    if (!base || avail <= 0) return;
+    t.style.setProperty("white-space", "nowrap", "important");
+    for (var i = 0; i < 6; i++) {
+      var cur = parseFloat(window.getComputedStyle(t).fontSize) || 0;
+      var need = textWidthOf(t);
+      if (!cur || !need || need <= avail || cur <= MIN_SITETITLE) break;
+      var next = Math.floor(cur * (avail / need) * 0.97 * 10) / 10;
+      if (next < MIN_SITETITLE) next = MIN_SITETITLE;
+      t.style.setProperty("font-size", next + "px", "important");
+    }
+  }
+
+  var _siteTimer = null;
+  function fitSiteTitleSoon() {
+    if (_siteTimer) window.clearTimeout(_siteTimer);
+    _siteTimer = window.setTimeout(fitSiteTitle, 80);
+  }
+
   function watchHeadline() {
     fitHeadline();
+    fitSiteTitle();
     window.addEventListener("resize", fitHeadlineSoon);
+    window.addEventListener("resize", fitSiteTitleSoon);
     window.addEventListener("orientationchange", fitHeadlineSoon);
+    window.addEventListener("orientationchange", fitSiteTitleSoon);
+    // 字体加载完成后文字宽度会变，重算一次
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () { fitSiteTitle(); });
+    }
     if (window.ResizeObserver) {
       var box = document.querySelector(".main-content");
       if (box) {
@@ -385,6 +420,16 @@
           lastW = w;
           fitHeadlineSoon();
         }).observe(box);
+      }
+      var bar = document.querySelector(".side-bar");
+      if (bar) {
+        var lastBarW = -1;
+        new window.ResizeObserver(function (entries) {
+          var w = Math.round(entries[0].contentRect.width);
+          if (w === lastBarW) return;
+          lastBarW = w;
+          fitSiteTitleSoon();
+        }).observe(bar);
       }
     }
   }

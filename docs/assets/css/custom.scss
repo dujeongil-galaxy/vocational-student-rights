@@ -330,6 +330,12 @@ body {
     font-weight: 700;
     font-size: 1rem;
     letter-spacing: .01em;
+    // 站点标题必须单行：不给折行机会，宽度锁在侧栏内，右侧内边距让出空间；
+    // 字号由 vsr.js 的 fitSiteTitle() 按可用宽度自适应缩小兜底
+    white-space: nowrap;
+    min-width: 0;
+    width: 100%;
+    padding-right: .5rem;
     &:hover { text-decoration: none; }
   }
   .nav-list .nav-list-item {
